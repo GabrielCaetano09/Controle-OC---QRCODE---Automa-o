@@ -1,0 +1,1 @@
+# Controle-OC---QRCODE---Automa-o
